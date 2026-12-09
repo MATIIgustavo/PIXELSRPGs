@@ -1,0 +1,45 @@
+{
+  "_comment": "Lista de TODAS as pastas planejadas. O jogo carrega as que existirem e ignora as que ainda não foram adicionadas. Ao copiar uma pasta nova para modules/, nada mais precisa ser editado.",
+  "modules": [
+    { "id": "save",        "stage": 1 },
+    { "id": "render",      "stage": 1 },
+    { "id": "input",       "stage": 1 },
+    { "id": "sprites",     "stage": 1 },
+    { "id": "world",       "stage": 1 },
+    { "id": "player",      "stage": 1 },
+    { "id": "hud",         "stage": 1 },
+    { "id": "menu",        "stage": 1 },
+
+    { "id": "map",         "stage": 2 },
+    { "id": "underground", "stage": 2 },
+
+    { "id": "items",       "stage": 3 },
+    { "id": "stats",       "stage": 3 },
+    { "id": "equipment",   "stage": 3 },
+
+    { "id": "creatures",   "stage": 4 },
+    { "id": "bestiary",    "stage": 4 },
+
+    { "id": "combat",      "stage": 5 },
+
+    { "id": "gathering",   "stage": 6 },
+    { "id": "professions", "stage": 6 },
+
+    { "id": "bosses",      "stage": 7 },
+    { "id": "dungeons",    "stage": 7 },
+
+    { "id": "npcs",        "stage": 8 },
+    { "id": "quests",      "stage": 8 },
+    { "id": "economy",     "stage": 8 },
+
+    { "id": "building",    "stage": 9 },
+    { "id": "farming",     "stage": 9 },
+
+    { "id": "daycycle",    "stage": 10 },
+    { "id": "weather",     "stage": 10 },
+    { "id": "events",      "stage": 10 },
+    { "id": "lore",        "stage": 10 },
+    { "id": "travel",      "stage": 10 },
+    { "id": "tutorial",    "stage": 10 }
+  ]
+}
